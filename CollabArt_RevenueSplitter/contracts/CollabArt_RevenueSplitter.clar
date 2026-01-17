@@ -68,7 +68,6 @@
 (define-read-only (get-project-count)
   (var-get project-counter)
 )
-
 ;; Public functions
 (define-public (create-project (name (string-ascii 50)))
   (let
