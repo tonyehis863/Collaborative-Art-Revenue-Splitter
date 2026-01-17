@@ -192,7 +192,6 @@
     (ok true)
   )
 )
-
 ;; Private functions
 (define-private (validate-total-percentage (project-id uint) (new-percentage uint))
   (let
