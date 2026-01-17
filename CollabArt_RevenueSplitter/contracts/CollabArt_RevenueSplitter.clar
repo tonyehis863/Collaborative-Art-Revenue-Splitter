@@ -201,7 +201,6 @@
     (<= total u100)
   )
 )
-
 (define-private (validate-percentage-update (project-id uint) (old-percentage uint) (new-percentage uint))
   (let
     (
