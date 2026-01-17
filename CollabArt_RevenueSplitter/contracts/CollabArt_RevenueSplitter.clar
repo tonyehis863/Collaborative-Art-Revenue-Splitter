@@ -91,7 +91,6 @@
     (ok new-project-id)
   )
 )
-
 (define-public (add-collaborator (project-id uint) (collaborator principal) (percentage uint))
   (let
     (
